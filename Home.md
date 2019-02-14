@@ -1,3 +1,6 @@
+To add a new file:
+`config add <filename>`
+
 To clone on new system:
 
 ``` bash
