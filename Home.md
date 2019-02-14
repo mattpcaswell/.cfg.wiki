@@ -4,7 +4,7 @@ To add a new file:
 To clone on new system:
 
 ``` bash
-git clone --bare https://github.com/mattpcaswell/.cfg $HOME/.cfg
+git clone --bare https://github.com/mattpcaswell/.cfg.git $HOME/.cfg
 alias config='git --git-dir=$HOME/.cfg/ --work-tree=$HOME'
 mkdir -p .config-backup
 config checkout
